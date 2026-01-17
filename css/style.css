@@ -1,0 +1,618 @@
+/*
+obecny
+ */
+*{
+    box-sizing: border-box;
+    vertical-align: top;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-size: 50px;
+    line-height: 64px;
+}
+
+h2{
+    font-size: 46px;
+    line-height: 54px;
+}
+
+h3{
+    font-size: 46px;
+    line-height: 54px;
+}
+
+p{
+    font-size: 16px;
+    margin: 15px 0 20px 0;
+}
+
+body{
+    font-family: Verdana, Tahoma, sans-serif;
+    width: 100%
+}
+
+li{
+    list-style-type: none;
+}
+
+.hide{
+    display: none;
+}
+/*
+navbar
+*/
+header{
+    background-color: #ff8264;
+    position: sticky;
+    top: 0;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px
+}
+
+.nav_links li{
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.nav_links li a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 300;
+    color: #000000;
+    transition: 0.2s ease;
+}
+
+.nav_links li a:hover{
+    color: #fff5a5;
+}
+
+.logo{
+    cursor: pointer; 
+}
+
+img{
+    width: 40%;
+    height: auto;
+    background: transparent;
+}
+
+.login_btn, .leg_btn{
+    background: #ffaa64;
+    border: 1px solid #ffaa64;
+    border-radius: 6px;
+    box-shadow: rgba(0, 0, 0, 0.1) 1px 2px 4px;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 16px;
+    min-height: 40px;
+    padding: 12px 14px;
+    transition: 0.3s ease;    
+}
+
+.login_btn:hover,
+.login_btn:active,
+.leg_btn:hover,
+.leg_btn:active{
+    background-color: initial;
+    background-position: 0 0;
+    color: #000000;
+}
+
+.search input{
+    border: none;
+    height: 40px;
+    width: 250px;
+    outline: none;
+    border-radius: 35px;
+    color: rgb(110,110,110);
+    text-align: center;
+}
+
+.search {
+    position: relative;
+    display: inline-block;
+}
+
+#res {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+
+#res a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+#res a:hover {
+    background-color: greenyellow;
+}
+
+#userInput:focus + #res {
+    display: block;
+}
+
+.profil_fotka{
+    height: 3rem;
+    width: auto;
+    cursor: pointer;
+}
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: #f9f9f9;
+    min-width: 150px;
+
+}
+
+.dropdown-content a{
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover{
+    background-color: #f9f9f9;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+/*
+main stranka
+ */
+.main{
+    background-image: url("../fotky/hrj.jpg");
+    height: 90vh;
+    width: 100%;
+    background-size: cover;
+    background-position: top 25% right 0;
+    display: flex;
+    align-content: center;
+    
+}
+
+.main h1{
+    color: #FFC72C;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.new_restaurants{
+    text-align: center;
+    background-color: #ffaa64;
+}
+
+.new_restaurants .new{
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #6c6330;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: rgba(149, 157, 165, 0.2) 0 8px 24px;
+    margin: 15px 0;
+    background-color: #f3d4d4;
+}
+
+.new_restaurants .new img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.new_restaurants .new .description{
+    text-align: start;
+    padding: 10px 0;
+}
+
+.new_restaurants .new .description span{
+    font-size: 12px;
+}
+
+.new_restaurants .new .description h5{
+    font-size: 14px;
+}
+
+.new_restaurants .new .description h6{
+    font-size: 10px;
+}
+
+.new_restaurants .show_new{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+
+.new_restaurants .show_new .new a{
+    text-decoration: none;
+    color: inherit;
+}
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #fff5a5;
+}
+/*
+forms
+ */
+.log_reg_body{
+    background-image: url("../fotky/food.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 87vh;
+}
+
+.zmena_body{
+    background-image: url("../fotky/food_zmena.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 87vh;
+}
+
+.udaje{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    width: 550px;
+    height: 550px;
+    background-color: #f3d4d4; /*f9f9f9*/
+    overflow: hidden;
+    font-size: 20px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.udaje h4{
+    margin-bottom: 10px;
+}
+
+.udaje a{
+    align-self: center;
+    background-color: #4caf50;
+    color: white;
+    padding: 1em 1.5em;
+}
+
+#zmena{
+    display: block;
+}
+
+.log_reg, #zmena, #nova{
+    border-radius: 20px;
+    width: 550px;
+    height: 550px;
+    background-color: #f3d4d4; /*f9f9f9*/
+    overflow: hidden;
+    font-size: 20px;
+}
+
+.have_you{
+    font-size: 15px;
+}
+
+.reg_nadpis{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 550;
+    padding: 40px 30px;
+    text-decoration: underline;
+}
+
+#form_registrace,
+#form_zmena,
+#form_nova{
+    display: flex;
+    flex-direction: column;
+}
+
+#povin{
+    font-size: 15px;
+}
+
+#form_registrace input
+, #form_zmena input,
+#form_nova input{
+    padding: 4px;
+}
+
+#form_registrace label
+, #form_zmena label,
+#form_nova label{
+    padding: 10px;
+}
+
+#form_registrace input[type=submit]
+, #form_zmena input[type=submit],
+#form_nova input[type=submit]{
+    margin-top: 20px;
+    font-size: 30px;
+    width: 100%;
+}
+
+.errorRadek{
+    color: red;
+    font-size: 10px;
+}
+
+/*#registrace{*/
+/*    display: none;*/
+/*}*/
+.login{
+    border-radius: 20px;
+    width: 550px;
+    height: 350px;
+    background-color: #f3d4d4; /*f9f9f9*/
+    overflow: hidden;
+    font-size: 20px;
+}
+
+.koment_form textarea{
+    resize: inherit;
+}
+
+/*
+seznam
+ */
+.polozky{
+    background-color: rgba(255, 155, 65, 0.56);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.polozky a{
+    text-decoration: None;
+    color: black;
+}
+
+.card{
+    background-color: #e0d5d5;
+    width: 1000px;
+    padding: 20px 20px 28px 20px;
+    box-sizing: border-box;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+.card img{
+    max-width: 300px;
+    height: 170px;
+    max-height: 300px;
+    object-fit: cover;
+    padding-right: 40px;
+}
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(255, 155, 65, 0.56);
+
+}
+
+.pagination a{
+    color: black;
+    float: left;
+    padding: 8px 16px;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+.pagination a.active {
+    background-color: #ff8264;
+}
+
+.pagination a:hover:not(.active){
+    background-color: #ddd;
+}
+/* 
+restaurace
+*/
+.restaurace{
+    display: flex;
+    margin: 50px;
+}
+
+.fotka {
+    height: 400px;
+    width: 500px;
+    overflow: hidden;
+    margin-right: 100px;
+
+}
+.fotka img {
+    height: auto;
+    width: 500px;
+}
+
+.popis{
+
+}
+
+.rating{
+    margin-bottom: 5%;
+}
+
+.komenty{
+    width: 70%;
+}
+
+.koment{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.recenze{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.comment-container {
+    display: flex;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    margin-bottom: 20px;
+}
+
+.profile-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.user-info-comment {
+    flex-grow: 1;
+}
+
+.user-name-count {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.comment-text {
+    margin-bottom: 5px;
+}
+
+.comment-date {
+    font-size: 0.8em;
+    color: #888;
+}
+
+
+
+
+input[type=submit] {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+@media print {
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    header {
+        display: none;
+    }
+
+    .nav_links {
+        display: none;
+    }
+
+    .hide {
+        display: none;
+    }
+
+    .dropdown {
+        display: none;
+    }
+
+    .main,
+    .new_restaurants {
+        margin: 20px;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: #333;
+    }
+
+    h6{
+        font-size: 80px;
+    }
+
+    a {
+        color: #007BFF;
+        text-decoration: none;
+    }
+
+    .new {
+        border: 1px solid #ccc;
+        margin-bottom: 20px;
+        padding: 10px;
+    }
+
+    .new img {
+        max-width: 90%;
+        height: auto;
+    }
+
+    .description {
+        margin-top: 10px;
+    }
+
+    .description h3 {
+        margin-bottom: 5px;
+    }
+
+    .description h6 {
+
+        color: #888;
+    }
+
+    #kontakt, #info {
+        margin: 20px;
+    }
+    
+}

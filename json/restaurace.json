@@ -1,0 +1,110 @@
+[
+    {
+        "jmeno": "dwa",
+        "adresa": "fwa 64",
+        "fotka": "images\/restaurace_default.png",
+        "cislo": "",
+        "web": "",
+        "id": "res_65898e702045a",
+        "hodnoceni": 0
+    },
+    {
+        "jmeno": "Mc Donald",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_65898ebbb56fa",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "Mc",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_65898ebbb56fo",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "Donald",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_65898ebbb56fi",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "Mcld",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_65898ebbb5pfa",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "Mc Do",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_65898uubb56fa",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "Md",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_65898ebbj56fa",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "Mwfard",
+        "adresa": "U Pepy 123",
+        "fotka": "images\/_Nepojmenovan\u00e9.jpg",
+        "cislo": "456 789 123",
+        "web": "mcdonald.cz",
+        "id": "res_6589webbj56fa",
+        "hodnoceni": "2.00"
+    },
+    {
+        "jmeno": "U Bedny",
+        "adresa": "Nad Ohrem 456",
+        "fotka": "images\/_user_656dfdb73f555_hrj.jpg",
+        "cislo": "",
+        "web": "",
+        "id": "res_6596b8c043979",
+        "hodnoceni": 0
+    },
+    {
+        "jmeno": "Nad Sn\u011b\u017ekou 4",
+        "adresa": "Pod \u017dupanem Doma 45",
+        "fotka": "images\/__user_656dfdb73f555_hrj.jpg",
+        "cislo": "",
+        "web": "",
+        "id": "res_6596ba9583e51",
+        "hodnoceni": 0
+    },
+    {
+        "jmeno": "\u0161pek",
+        "adresa": "r 789",
+        "fotka": "images\/res_6596bb4c9a3f6___user_656dfdb73f555_hrj.jpg",
+        "cislo": "",
+        "web": "",
+        "id": "res_6596bb4c9a3f6",
+        "hodnoceni": 0
+    },
+    {
+        "jmeno": "r",
+        "adresa": "rw 8",
+        "fotka": "images\/restaurace_default.png",
+        "cislo": "",
+        "web": "",
+        "id": "res_6596bb6bc0617",
+        "hodnoceni": 0
+    }
+]

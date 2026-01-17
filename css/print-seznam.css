@@ -1,0 +1,12 @@
+.card{
+    background-color: #e0d5d5;
+    width: 1000px;
+    border: black 2px solid;
+    margin: 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+*{
+    background-color: #f9f9f9;
+}
